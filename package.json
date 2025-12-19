@@ -1,0 +1,30 @@
+{
+  "name": "ai-website-builder",
+  "version": "1.0.0",
+  "description": "Autonomous website-building AI system using small models and explicit control flow",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "bun src/cli.js",
+    "dev": "bun --watch src/cli.js",
+    "test": "bun test"
+  },
+  "keywords": ["ai", "website-builder", "automation", "code-generation"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.17.1",
+    "@browserbasehq/stagehand": "^1.5.0",
+    "dotenv": "^17.2.3",
+    "enquirer": "^2.4.1",
+    "openai": "^4.28.0",
+    "ora": "^8.0.1",
+    "picocolors": "^1.0.0",
+    "playwright": "^1.41.2",
+    "zod": "^3.22.4",
+    "zod-to-json-schema": "^3.25.0"
+  },
+  "devDependencies": {
+    "bun-types": "^1.0.0"
+  }
+}
